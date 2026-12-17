@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "type": "prompts",
+  "slug": "security-pr-audit",
+  "displayName": "Zero-Trust Security & OWASP Audit",
+  "version": "1.0.0",
+  "category": "security",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "system_only",
+  "description": "Audits code changes for OWASP vulnerabilities, SQL injection, path traversal, SSRF, secret leaks, and sandbox escapes.",
+  "variables": [
+    "target"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/security-pr-audit#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/security-pr-audit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/security-pr-audit.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/security-pr-audit"
+  }
+}
